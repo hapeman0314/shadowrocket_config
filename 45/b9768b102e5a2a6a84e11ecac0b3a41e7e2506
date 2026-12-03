@@ -1,0 +1,14 @@
+Shadowrocket_AI_Remote_AD.conf
+  h_fd85d35ad73d3a 1-248
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "45b9768b102e5a2a6a84e11ecac0b3a41e7e2506",
+  "prompts": {},
+  "humans": {
+    "h_fd85d35ad73d3a": {
+      "author": "ckyang <ckyang@leqee.com>"
+    }
+  }
+}
